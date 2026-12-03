@@ -1,5 +1,5 @@
 echo curl --insecure -Lo %%programdata%%\CetroWall.jpg http://172.16.0.35/CetroWallDic.jpg > C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
-echo "C:\Program Files\Fortinet\FortiClient\FortiESNAC.exe" -r ems.cetrogar.com.ar >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
+echo rem "C:\Program Files\Fortinet\FortiClient\FortiESNAC.exe" -r ems.cetrogar.com.ar >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
 echo "C:\Program Files\Fortinet\FortiClient\FortiESNAC.exe" -r ems.cetrogar.com.ar -k 0x23234832642d4c33334e246f >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
 echo "C:\Program Files\Fortinet\FortiEDR\FortiEDRCollectorService.exe" --start >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
 echo Reg.exe add "HKLM\SOFTWARE\Policies\Microsoft\Edge" /v "Microsoft365CopilotChatIconEnabled" /t REG_DWORD /d "2" /f >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
@@ -7,5 +7,5 @@ echo Reg.exe add "HKLM\SOFTWARE\Policies\Microsoft\Edge" /v "HubsSidebarEnabled"
 echo echo Resgistro de Forti %%date%% - %%time%% >> %%programdata%%\Services\log.txt >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
 echo start "" "C:\ProgramData\Bginfo64.exe" C:\ProgramData\bginfo.bgi /timer:0 /nolicprompt >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
 echo exit >> C:\inetpub\wwwroot\CDN_Cetro\assets\startHourly.txt
-echo Hourly %date% - %time% >> %programdata%\Services\log.txt
+echo Hourly_EPPupd %date% - %time% >> %programdata%\Services\log.txt
 exit
